@@ -1,6 +1,9 @@
-#Diagrama De flujo
-![Captura de pantalla 2023-11-27 083247](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142938507/8ec01492-5355-4201-9902-9a6cfeccbf0d)
+# Diagrama De flujo
+
 En esta imagen se evidencia el recorrido del usuario interactuando con la aplicación 
+
+![Captura de pantalla 2023-11-27 083247](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142938507/8ec01492-5355-4201-9902-9a6cfeccbf0d)
+
 # Diagrama de caja negra
 
 En este diagrama definimos los actuadores  y sensores que íbamos a utilizar 
