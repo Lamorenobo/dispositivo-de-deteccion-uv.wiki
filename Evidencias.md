@@ -1,5 +1,5 @@
 # Durante este largo y provechoso proceso...
-### nos encargamos de documentar cada paso de la creacion de nuestro dispositivo, esta "linea del tiempo" se puede ver con mas especificidad en el readme sin embargo aca se presentaran ciertas imagenes que docuementan la elaboracion del dispositivo
+Nos encargamos de documentar cada paso de la creacion de nuestro dispositivo, esta "linea del tiempo" se puede ver con mas especificidad en el readme sin embargo aca se presentaran ciertas imagenes que docuementan la elaboracion del dispositivo
 
 ### Ensamble
 Este proceso fue un poco complejo debido a la poca experticia de nosotros para soldar los elementos, sin embargo lo sacamos adelante
