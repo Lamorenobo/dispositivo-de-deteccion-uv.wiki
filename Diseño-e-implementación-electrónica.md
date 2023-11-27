@@ -9,11 +9,12 @@ Tras varios errores por la colocación de Pines y ajustes en cuanto a las medida
 ![Captura de pantalla 2023-11-27 073500](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142938507/c704bc2f-30c0-4558-b640-a9fb17d5bda2)
 
 
- ### En esta imagen podemos ver el diseño 3D de la PCB con cada uno de los componentes y el nombre de la materia en el medio de esta 
+### En esta imagen...
+Podemos ver el diseño 3D de la PCB con cada uno de los componentes y el nombre de la materia en el medio de esta 
 
 ![284272939-c3e9036d-4973-42ae-8b6a-c8f784393c59](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/7db9613a-7812-4297-ba55-cb3e0bf114f9)
 
- ## El proceso de esta imagen fue enviar el diseño de la PCB a Yahiko, donde podemos evidenciar el resultado final de esta 
+El proceso de esta imagen fue enviar el diseño de la PCB a Yahiko, donde podemos evidenciar el resultado final de esta 
 
 ![284107654-1a7ce271-ddc5-4419-be28-f555582dc895](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/d80471ea-4bb6-4f1d-a52e-c623c5b03b7d)
 
