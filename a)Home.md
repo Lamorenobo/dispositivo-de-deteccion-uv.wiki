@@ -17,6 +17,7 @@ El Dispositivo de Detección UV es un proyecto pensado para avisar a las persona
 
 
 ### Video
-https://www.youtube.com/watch?v=EpqT9yco2_8 
 
+
+https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142938507/7a6a0507-e3a7-4e52-b333-51a3234b38c1
 
