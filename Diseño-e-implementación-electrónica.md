@@ -10,6 +10,8 @@ Tras varios errores por la colocación de Pines y ajustes en cuanto a las medida
 
 
 ### En esta imagen...
+
+
 Podemos ver el diseño 3D de la PCB con cada uno de los componentes y el nombre de la materia en el medio de esta 
 
 ![284272939-c3e9036d-4973-42ae-8b6a-c8f784393c59](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/7db9613a-7812-4297-ba55-cb3e0bf114f9)
