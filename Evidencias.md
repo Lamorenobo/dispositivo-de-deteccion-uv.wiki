@@ -14,8 +14,8 @@ Si bien esto podría no considerarse como error por que tuvimos el resultado esp
 
 ![284107045-cd006ca4-e626-4ef7-86d0-6ea3b0fa4b34](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/ec64f964-8089-4b17-90f4-ad1e5d282cbd)
 
-
-
+Tras tener la programación del microcontrolador y el esquema del circuito, procedimos a pasarlo todo a una protoboard y comprobar el funcionamiento de todo el dispositivo
+ 
 ![284111712-7859dd87-f984-44a2-aa87-1661b7eeefd0](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/475bc2b3-1210-471b-b640-73c506f4a8b0)
 
 # Proceso PCB...
