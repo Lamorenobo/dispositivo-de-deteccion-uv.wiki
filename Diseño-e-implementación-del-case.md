@@ -9,3 +9,13 @@ Debido a errores durante el modelado 3D nos vimos obligados a abrir un poco mas 
 
 ![IMG-20231126-WA0027](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/960e2809-5f4b-40a7-a500-81b4c07b9e1d)
 ![IMG-20231126-WA0028](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/dad7664d-9f7b-4403-9dec-1cdb16af821c)
+
+## Implementacion
+
+Nuestro proyecto terminado y hecho en la PCB solo tenia que ser encajado de forma correcta en el modelo del Case y sobre esta colocar la Tapa, ya que realmente no es un dispositivo que abarque mucho espacio.
+
+![285733496-1b4e70c9-a4f9-4ee5-8bf3-af28fe63ef32](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/f452c815-faaf-45b4-93c8-ce7c7d98a459)
+
+![285733729-bd901661-d68d-4cf2-8d94-f8f066b124d4](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/23612237-e419-43d9-abb5-7f5a120e2b39)
+
+
