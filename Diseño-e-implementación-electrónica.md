@@ -18,9 +18,7 @@ Podemos ver el diseño 3D de la PCB con cada uno de los componentes y el nombre 
 
 El proceso de esta imagen fue enviar el diseño de la PCB a Yahiko, donde podemos evidenciar el resultado final de esta 
 
-![284107654-1a7ce271-ddc5-4419-be28-f555582dc895](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/d80471ea-4bb6-4f1d-a52e-c623c5b03b7d)
-
-### Por ultimo tuvimos que soldar cada uno de los componentes de la PCB, para el correcto funcionamiento del dispositivo y aquí se evidencia su funcionamiento 
+![284107654-1a7ce271-ddc5-4419-be28-f555582dc895](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/d80471ea-4bb6-4f1d-a52e-c623c5bPor ultimo tuvimos que soldar cada uno de los componentes de la PCB, para el correcto funcionamiento del dispositivo y aquí se evidencia su funcionamiento 
 
 ![284108044-cf82e874-7b2d-4036-8f81-4ffe877c1216](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/4b362d89-bdb3-4ecc-b822-2366e9194704)
 ### En esta imagen podemos evidenciar de mejor manera cada uno de los componentes de la Pcb
