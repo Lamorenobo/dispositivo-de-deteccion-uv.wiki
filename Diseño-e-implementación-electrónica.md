@@ -6,7 +6,9 @@ Primero empezamos con la esquematizacion del circuito
 ## Diseño PCB:
 Tras varios errores por la colocación de Pines y ajustes en cuanto a las medidas para evitar canales superpuestos, este fue el resultado de hacer el ruteo correspondiente de la PCB:
 
-![284107648-33144e16-bc5f-4f5a-9cc6-ff85843e0b53](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/3697f88a-6868-4708-aea4-47f692126605)
+![Captura de pantalla 2023-11-27 073500](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142938507/c704bc2f-30c0-4558-b640-a9fb17d5bda2)
+
+
  ### Visualizacion 3D de la PCB
 
 ![284272939-c3e9036d-4973-42ae-8b6a-c8f784393c59](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142939223/7db9613a-7812-4297-ba55-cb3e0bf114f9)
