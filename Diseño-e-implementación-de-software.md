@@ -105,6 +105,8 @@ while True:
 
 ## Aplicacion por medio de MIT app inventor
 Por medio de MIT app inventor se creo un APK que recibiera los datos proporcionados por el Dispositivo de Deteccion UV mediante conexion Wi-Fi con el Dispositivo y mostrara al usuario el indice de radiacion UV en tiempo presente
+
+
 ![appinventor](https://github.com/Lamorenobo/dispositivo-de-deteccion-uv/assets/142938507/a5b30c3a-6c36-4304-b41a-54980655ebd0)
 
 
