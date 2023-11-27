@@ -1,5 +1,5 @@
 # Código sobre las diferentes pruebas unitarias de sensores y actuadores:
-### Codigo del Microcontrolador(ESP-32) que mediante unos rango (de 0 a 65335) preeestablecidos de acuerdo las señales enviadas por el sensor UV GUVA, encendía determinado Led e incluso activaba el Buzzer Pasivo.
+### Codigo del Microcontrolador(ESP-32) que mediante unos rangos preestablecidos y de acuerdo las señales enviadas por el sensor UV GUVA, encendía determinado Led e incluso activaba el Buzzer Pasivo.
 
 
 ``` # import usocket as socket
