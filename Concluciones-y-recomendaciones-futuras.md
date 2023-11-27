@@ -1,0 +1,8 @@
+### Concluciones
+Este proyecto significo un aprendizaje significativo para cada integrante del grupo, uno de los mas importantes es el hecho de explorar y adentrare en distintas tecnologías , en este caso (esp-32), salir de nuestra zona de confort (Arduino) y aprender sobre nuevas y provechoso módulos que nos servirán en nuestra vida de ingenieros mas adelante.Ademas desarrollamos exponencialmente el ser autodidacta y sobre todo a manejar la frustacion puesto que durante las fases de pruebas NUNCA va a salir a la primera, posiblemente tampoco a la segunda ni tercera ni cuarta etc....,pero con paciencia se lograra el objetivo.
+Específicamente el resultado de nuestro proyecto fue satisfactorio sin embargo la exactitud del sensor no era 100% debido a que era uno de los mas baratos del mercado, pero se acercaba mucho a los valores reales de intensidad UV.
+
+### Recomendaciones.
+* Durante el proceso de soldadura de los componentes en la PCB siempre medir la continuidad, para evitar sustos futuros.
+* Es indispensable realizar diagramas negros y tecnológicos ya que ayudan a estructurar la idea que se tiene en la cabeza del proyecto, y la falta de estos puede conducir a la poca claridad cuando se tiene que empezar a prototipar
+* No engancharse con solo un tipo de tecnología por la pereza de aprender el funciomaiento de otras cosas ya que esto solo hará que nos auto limitemos y así mismo auto limitemos nuestro proyecto
